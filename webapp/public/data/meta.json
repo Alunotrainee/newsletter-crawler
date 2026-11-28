@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-27T16:18:33.893Z",
+ "generatedAt": "2026-11-28T15:12:17.044Z",
  "totals": {
-  "articles": 19274,
+  "articles": 19275,
   "summaries": 18965,
   "classified": 19191
  },
@@ -59,7 +59,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 418
+   "count": 419
   },
   {
    "id": 11,
@@ -4659,7 +4659,7 @@
   {
    "file": "contents.part1.json",
    "from": 9379,
-   "to": 19740
+   "to": 19741
   }
  ]
 }

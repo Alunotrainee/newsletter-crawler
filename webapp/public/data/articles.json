@@ -761250,5 +761250,22 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19741,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/neuralink-brain-chip-enters-the-big-leagues",
+  "title": "Neuralink's brain chip enters the big leagues",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, tech enthusiasts. Neuralink just won the FDA’s approval for a late-stage trial, moving Elon Musk’s brain chip one step closer to market. But the hard part starts now — just ask rival Synchron, which hit pause on its own implant study this month. Also today: Amazon workers stage strikes and protests in 20+ countries on Black Friday, and X finally hands parents some controls. In to",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-11-27",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]
