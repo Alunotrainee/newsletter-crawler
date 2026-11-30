@@ -1,22 +1,22 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-28T15:12:22.548Z",
+ "generatedAt": "2026-11-30T18:35:33.115Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 19275,
+  "articles": 19276,
   "summaries": 18965,
   "classified": 19191,
   "byKind": {
    "news": 11514,
    "tool": 4250,
    "release": 2748,
-   "unknown": 763
+   "unknown": 764
   }
  },
  "dates": {
   "min": "2015-01-19",
-  "max": "2026-11-27"
+  "max": "2026-11-30"
  },
  "sources": [
   {
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 419
+   "count": 420
   },
   {
    "id": 11,
@@ -765877,6 +765877,23 @@
    "kind": null,
    "section": null,
    "date": "2026-11-27",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19742,
+   "url": "https://www.therundown.ai/articles/encryption-may-be-ai-next-math-target",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "Encryption may be AI's next math target",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, AI enthusiasts, and welcome to our 9,328 new readers. AI's cyber risks and its run of field-altering math proofs have defined the last few months. Now, rumors are flying that the two may be about to collide. The fear is that AI is nearing a break in the math behind encryption, which guards everything from bank balances to private messages. Nothing is confirmed, but one leading compu",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-11-30",
    "verifyStatus": null,
    "tags": {}
   }
