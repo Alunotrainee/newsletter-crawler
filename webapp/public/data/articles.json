@@ -761284,5 +761284,39 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19743,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/this-robot-is-wired-to-living-human-brain-cells",
+  "title": "This robot is wired to living human brain cells",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, robotics enthusiasts. Back in the day, people were hooked on RoboCop, the movie about a cop who was half man, half machine. Now, a San Francisco startup has built something with a hint of that idea. OpenMind’s humanoid Iris isn’t a cop, and it’s mostly machine, but it has one unusual human touch: living brain cells that help shape its mood. Also today, we look at how well languag",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-11-30",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
+ },
+ {
+  "id": 19744,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/the-ai-slowdown-round-2",
+  "title": "The AI slowdown, round 2",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, AI enthusiasts, and welcome to our 4,778 new readers. In September, the talk around AI from top labs was all about ‘pacing.’ After a brief break in the rhetoric, both Anthropic and OpenAI picked the frontier slowdown talk back up on the same day. With Anthropic’s Dario Amodei pushing for concrete laws that would let regulators stop training runs, and OpenAI’s Sam Altman and Greg Br",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-01",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]
