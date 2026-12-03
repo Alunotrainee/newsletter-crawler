@@ -1,22 +1,22 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-02T01:27:21.160Z",
+ "generatedAt": "2026-12-03T06:28:51.405Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 19278,
+  "articles": 19280,
   "summaries": 18965,
   "classified": 19191,
   "byKind": {
    "news": 11514,
    "tool": 4250,
    "release": 2748,
-   "unknown": 766
+   "unknown": 768
   }
  },
  "dates": {
   "min": "2015-01-19",
-  "max": "2026-12-01"
+  "max": "2026-12-02"
  },
  "sources": [
   {
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 422
+   "count": 424
   },
   {
    "id": 11,
@@ -765923,6 +765923,40 @@
    "titlePt": null,
    "summaryPt": null,
    "snippet": "Good morning, AI enthusiasts, and welcome to our 4,778 new readers. In September, the talk around AI from top labs was all about ‘pacing.’ After a brief break in the rhetoric, both Anthropic and OpenAI picked the frontier slowdown talk back up on the same day. With Anthropic’s Dario Amodei pushing for concrete laws that would let regulators stop training runs, and OpenAI’s Sam Altman and Greg Br",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-01",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19745,
+   "url": "https://www.therundown.ai/articles/amazon-the-open-weight-ai-lab",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "Amazon, the open-weight AI lab",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, AI enthusiasts, and welcome to our 5,839 new readers. Amazon has the AI chips, the cloud, and certainly the customers. What it hasn’t had is its own strong model. After a year of silence and an overhaul of its old Nova line, the tech giant looks ready to change that. Its new Ergo model just came out of nowhere to top the U.S. open-weight rankings, with a speed, price, and intellige",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-02",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19746,
+   "url": "https://www.therundown.ai/articles/spacex-and-tesla-near-4t-merger",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "SpaceX and Tesla near $4T merger",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, tech enthusiasts. Elon Musk’s empire could be gearing up for another major expansion, and Wall Street might be in for a wild ride. Tesla and SpaceX are reportedly circling a nearly $4T mega-merger that could deliver a massive payday for shareholders while handing Musk something even more valuable than money: unprecedented control over his sprawling tech kingdom. In today’s tech ru",
    "issueUrl": "https://www.therundown.ai/articles",
    "blurb": null,
    "kind": null,

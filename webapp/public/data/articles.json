@@ -761318,5 +761318,39 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19745,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/amazon-the-open-weight-ai-lab",
+  "title": "Amazon, the open-weight AI lab",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, AI enthusiasts, and welcome to our 5,839 new readers. Amazon has the AI chips, the cloud, and certainly the customers. What it hasn’t had is its own strong model. After a year of silence and an overhaul of its old Nova line, the tech giant looks ready to change that. Its new Ergo model just came out of nowhere to top the U.S. open-weight rankings, with a speed, price, and intellige",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-02",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
+ },
+ {
+  "id": 19746,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/spacex-and-tesla-near-4t-merger",
+  "title": "SpaceX and Tesla near $4T merger",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, tech enthusiasts. Elon Musk’s empire could be gearing up for another major expansion, and Wall Street might be in for a wild ride. Tesla and SpaceX are reportedly circling a nearly $4T mega-merger that could deliver a massive payday for shareholders while handing Musk something even more valuable than money: unprecedented control over his sprawling tech kingdom. In today’s tech ru",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-01",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]
