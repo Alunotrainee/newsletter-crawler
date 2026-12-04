@@ -1,22 +1,22 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-03T06:28:51.405Z",
+ "generatedAt": "2026-12-04T14:28:39.376Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 19280,
+  "articles": 19283,
   "summaries": 18965,
   "classified": 19191,
   "byKind": {
    "news": 11514,
    "tool": 4250,
    "release": 2748,
-   "unknown": 768
+   "unknown": 771
   }
  },
  "dates": {
   "min": "2015-01-19",
-  "max": "2026-12-02"
+  "max": "2026-12-04"
  },
  "sources": [
   {
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 424
+   "count": 427
   },
   {
    "id": 11,
@@ -765962,6 +765962,57 @@
    "kind": null,
    "section": null,
    "date": "2026-12-01",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19747,
+   "url": "https://www.therundown.ai/articles/ai-discoveries-trigger-big-tech-encryption-alarm",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "AI discoveries trigger Big Tech’s encryption alarm",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, AI enthusiasts, and welcome to our 4,071 new readers. The biggest names in tech are making a rare joint call to upgrade the encryption securing the world’s bank transfers, private messages, and crypto wallets, following new mathematical discoveries made by AI. No need to panic. Nothing’s been broken yet… but the industry is clearly hitting the gas to get ahead of what increasingly",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-04",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19748,
+   "url": "https://www.therundown.ai/articles/china-clamps-down-on-advanced-robot-exports",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "China clamps down on advanced robot exports",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, robotics enthusiasts. China supplies most of the world’s robot dogs and humanoids. From Dec. 29, certain legged machines — plus selected joints, software, and know-how — need Beijing’s sign-off to leave the country. The fine print gets specific, right down to how far a robot can jump. Beijing says it’s for national security; Bloomberg says it’s tit for tat. In today’s robotics run",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-03",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19749,
+   "url": "https://www.therundown.ai/articles/bernie-sanders-declares-ai-a-national-emergency",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "Bernie Sanders declares AI a 'national emergency'",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, AI enthusiasts, and welcome to our 4,440 new readers. Four in five Americans say AI needs more regulation, and voters just spent the midterms pushing back hard on data centers. One of the most outspoken U.S. senators thinks Washington is now out of excuses. Bernie Sanders used a Senate floor speech to call AI a “national emergency,” warning of dangers to jobs, democracy, and human",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-03",
    "verifyStatus": null,
    "tags": {}
   }
