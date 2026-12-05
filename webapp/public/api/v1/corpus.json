@@ -1,17 +1,17 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-04T14:28:39.376Z",
+ "generatedAt": "2026-12-05T15:19:42.763Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 19283,
+  "articles": 19284,
   "summaries": 18965,
   "classified": 19191,
   "byKind": {
    "news": 11514,
    "tool": 4250,
    "release": 2748,
-   "unknown": 771
+   "unknown": 772
   }
  },
  "dates": {
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 427
+   "count": 428
   },
   {
    "id": 11,
@@ -766013,6 +766013,23 @@
    "kind": null,
    "section": null,
    "date": "2026-12-03",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19750,
+   "url": "https://www.therundown.ai/articles/banks-have-a-dirty-little-data-sharing-secret",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "Banks have a dirty little data-sharing secret",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, tech enthusiasts. Start a bank application, bail halfway, close the tab — your Social Security number may already be shared with Reddit or X. Security researchers found eight U.S. banks and credit unions sending applicants’ sensitive data to ad platforms before they hit “Submit.” Even Reddit’s own rules prohibit advertisers from sharing this kind of information. In today’s tech ru",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-04",
    "verifyStatus": null,
    "tags": {}
   }

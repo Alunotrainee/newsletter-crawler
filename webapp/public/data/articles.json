@@ -761403,5 +761403,22 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19750,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/banks-have-a-dirty-little-data-sharing-secret",
+  "title": "Banks have a dirty little data-sharing secret",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, tech enthusiasts. Start a bank application, bail halfway, close the tab — your Social Security number may already be shared with Reddit or X. Security researchers found eight U.S. banks and credit unions sending applicants’ sensitive data to ad platforms before they hit “Submit.” Even Reddit’s own rules prohibit advertisers from sharing this kind of information. In today’s tech ru",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-04",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]
