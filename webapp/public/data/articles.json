@@ -761420,5 +761420,22 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19751,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/the-nsa-quiet-brake-on-frontier-ai",
+  "title": "The NSA's quiet brake on frontier AI",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, AI enthusiasts, and welcome to our 6,777 new readers. Last week, Big Tech’s encryption warnings (and plenty of rumors and noise on social media) sent the internet spiraling into chaos. The labs have been driving the disclosures, but another player may be quietly pulling the strings behind the scenes. A new report just revealed that the U.S. National Security Agency has been vetting",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-07",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]

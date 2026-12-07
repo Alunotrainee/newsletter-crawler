@@ -1,22 +1,22 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-05T15:19:42.763Z",
+ "generatedAt": "2026-12-07T18:40:14.589Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 19284,
+  "articles": 19285,
   "summaries": 18965,
   "classified": 19191,
   "byKind": {
    "news": 11514,
    "tool": 4250,
    "release": 2748,
-   "unknown": 772
+   "unknown": 773
   }
  },
  "dates": {
   "min": "2015-01-19",
-  "max": "2026-12-04"
+  "max": "2026-12-07"
  },
  "sources": [
   {
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 428
+   "count": 429
   },
   {
    "id": 11,
@@ -766030,6 +766030,23 @@
    "kind": null,
    "section": null,
    "date": "2026-12-04",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19751,
+   "url": "https://www.therundown.ai/articles/the-nsa-quiet-brake-on-frontier-ai",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "The NSA's quiet brake on frontier AI",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, AI enthusiasts, and welcome to our 6,777 new readers. Last week, Big Tech’s encryption warnings (and plenty of rumors and noise on social media) sent the internet spiraling into chaos. The labs have been driving the disclosures, but another player may be quietly pulling the strings behind the scenes. A new report just revealed that the U.S. National Security Agency has been vetting",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-07",
    "verifyStatus": null,
    "tags": {}
   }
