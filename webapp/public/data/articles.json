@@ -761437,5 +761437,39 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19752,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment",
+  "title": "Real-time AI avatar has a Shaq-sized moment",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, AI enthusiasts, and welcome to our 3,629 new readers. Three ex-Apple researchers spent 18 months building an AI you could talk to face-to-face. A month after release, it’s now turning up on some of the biggest feeds on the Internet. Nuance Labs’ Emma has gone from research preview to popular YouTube streams to Shaq’s Instagram in about four weeks, with a viral glitch clip thrown in",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-08",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
+ },
+ {
+  "id": 19753,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/beijing-wants-an-off-switch-for-robot-emotions",
+  "title": "Beijing wants an off switch for robot emotions",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, robotics enthusiasts. Chinese robot makers have been giving humanoids silicone skin and simulated emotions, and sending them into homes. Now Beijing is stepping in. To avoid a real-life version of the movie ‘Her,’ it wants them to ship with a one-click switch that turns those emotions off. In today’s robotics rundown: China proposes kill switch for robot emotions Foundation fi",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-07",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]
