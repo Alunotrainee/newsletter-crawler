@@ -761471,5 +761471,39 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19754,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/google-new-banana-brings-editing-to-the-forefront",
+  "title": "Google’s new Banana brings editing to the forefront",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, AI enthusiasts, and welcome to our 5,332 new readers. AI image models have already reached wild levels of quality, but editing was still the frustrating, hit-or-miss element, often sending people back to legacy design apps. Google’s latest Nano Banana 3 is the new top editor on the block, coming with tools like layers, transparency, and granular object changes — a step forward that",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-09",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
+ },
+ {
+  "id": 19755,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/openai-nvidia-back-bezos-wild-space-dream",
+  "title": "OpenAI, Nvidia back Bezos’s wild space dream",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, tech enthusiasts. Jeff Bezos bankrolled his space company Blue Origin for 26 years. Now Nvidia and OpenAI are helping pick up the tab in a $10B-plus round that values the company at north of $140B. There’s just one problem: His flagship rocket is grounded, and his ambitions are getting wilder by the minute. In today’s tech rundown: Blue Origin banks $10B, rocket grounded Lilly",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-08",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]

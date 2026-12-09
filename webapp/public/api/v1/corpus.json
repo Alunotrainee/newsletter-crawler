@@ -1,22 +1,22 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-08T17:48:30.283Z",
+ "generatedAt": "2026-12-09T20:08:15.294Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 19287,
+  "articles": 19289,
   "summaries": 18965,
   "classified": 19191,
   "byKind": {
    "news": 11514,
    "tool": 4250,
    "release": 2748,
-   "unknown": 775
+   "unknown": 777
   }
  },
  "dates": {
   "min": "2015-01-19",
-  "max": "2026-12-08"
+  "max": "2026-12-09"
  },
  "sources": [
   {
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 431
+   "count": 433
   },
   {
    "id": 11,
@@ -766081,6 +766081,40 @@
    "kind": null,
    "section": null,
    "date": "2026-12-07",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19754,
+   "url": "https://www.therundown.ai/articles/google-new-banana-brings-editing-to-the-forefront",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "Google’s new Banana brings editing to the forefront",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, AI enthusiasts, and welcome to our 5,332 new readers. AI image models have already reached wild levels of quality, but editing was still the frustrating, hit-or-miss element, often sending people back to legacy design apps. Google’s latest Nano Banana 3 is the new top editor on the block, coming with tools like layers, transparency, and granular object changes — a step forward that",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-09",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19755,
+   "url": "https://www.therundown.ai/articles/openai-nvidia-back-bezos-wild-space-dream",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "OpenAI, Nvidia back Bezos’s wild space dream",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, tech enthusiasts. Jeff Bezos bankrolled his space company Blue Origin for 26 years. Now Nvidia and OpenAI are helping pick up the tab in a $10B-plus round that values the company at north of $140B. There’s just one problem: His flagship rocket is grounded, and his ambitions are getting wilder by the minute. In today’s tech rundown: Blue Origin banks $10B, rocket grounded Lilly",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-08",
    "verifyStatus": null,
    "tags": {}
   }

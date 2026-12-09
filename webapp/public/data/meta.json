@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-08T17:48:24.691Z",
+ "generatedAt": "2026-12-09T20:08:10.706Z",
  "totals": {
-  "articles": 19287,
+  "articles": 19289,
   "summaries": 18965,
   "classified": 19191
  },
@@ -59,7 +59,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 431
+   "count": 433
   },
   {
    "id": 11,
@@ -4604,7 +4604,7 @@
  ],
  "dates": {
   "min": "2015-01-19",
-  "max": "2026-12-08"
+  "max": "2026-12-09"
  },
  "toolContentTypes": [
   "tool-release",
@@ -4659,7 +4659,7 @@
   {
    "file": "contents.part1.json",
    "from": 9379,
-   "to": 19753
+   "to": 19755
   }
  ]
 }
