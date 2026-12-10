@@ -1,22 +1,22 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-09T20:08:15.294Z",
+ "generatedAt": "2026-12-10T22:05:49.299Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 19289,
+  "articles": 19290,
   "summaries": 18965,
   "classified": 19191,
   "byKind": {
    "news": 11514,
    "tool": 4250,
    "release": 2748,
-   "unknown": 777
+   "unknown": 778
   }
  },
  "dates": {
   "min": "2015-01-19",
-  "max": "2026-12-09"
+  "max": "2026-12-10"
  },
  "sources": [
   {
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 433
+   "count": 434
   },
   {
    "id": 11,
@@ -766115,6 +766115,23 @@
    "kind": null,
    "section": null,
    "date": "2026-12-08",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19756,
+   "url": "https://www.therundown.ai/articles/openai-tries-to-settle-the-ai-water-debate",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "OpenAI tries to settle the AI water debate",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, AI enthusiasts, and welcome to our 4,906 new readers. Outside of potentially ending the world, the environmental toll might be the single biggest critique from the anti-AI crowd. But how much of it really holds up? Not much, if you ask OpenAI. The company’s latest report dives into ChatGPT’s water and electricity use, with totals small enough to count in sesame seeds and teaspoons.",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-10",
    "verifyStatus": null,
    "tags": {}
   }

@@ -761505,5 +761505,22 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19756,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/openai-tries-to-settle-the-ai-water-debate",
+  "title": "OpenAI tries to settle the AI water debate",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, AI enthusiasts, and welcome to our 4,906 new readers. Outside of potentially ending the world, the environmental toll might be the single biggest critique from the anti-AI crowd. But how much of it really holds up? Not much, if you ask OpenAI. The company’s latest report dives into ChatGPT’s water and electricity use, with totals small enough to count in sesame seeds and teaspoons.",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-10",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]
