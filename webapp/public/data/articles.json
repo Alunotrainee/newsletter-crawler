@@ -761556,5 +761556,22 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19759,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/nvidia-cuts-huang-salary-to-1",
+  "title": "Nvidia cuts Huang’s salary to $1",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, tech enthusiasts. Jensen Huang is back at the helm of Nvidia — on a $1 salary. After resigning over conduct violations and returning 11 days later, the AI chip king has lost his cash bonuses through fiscal 2028. As for keeping chips out of the wrong hands, the new plan is simple — Nvidia holds on to them itself. In today’s tech rundown: Jensen Huang is now Nvidia’s $1 man Goog",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-11",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]
