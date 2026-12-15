@@ -761573,5 +761573,22 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19760,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/openai-wins-back-the-crowd",
+  "title": "OpenAI wins back the crowd",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, AI enthusiasts, and welcome to our 8,138 new readers. The holidays are almost here, which means a flurry of big releases from the top AI labs to end the year with momentum. Coming off a widely panned model, OpenAI faced even higher stakes. GPT-6.3 Astra looks to have delivered a turnaround, with demos lighting up X and Sam Altman declaring OpenAI “so back.” But with Anthropic and Go",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-14",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]

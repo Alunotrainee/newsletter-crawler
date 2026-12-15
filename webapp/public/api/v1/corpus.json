@@ -1,22 +1,22 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-12T21:44:10.590Z",
+ "generatedAt": "2026-12-15T00:49:43.214Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 19293,
+  "articles": 19294,
   "summaries": 18965,
   "classified": 19191,
   "byKind": {
    "news": 11514,
    "tool": 4250,
    "release": 2748,
-   "unknown": 781
+   "unknown": 782
   }
  },
  "dates": {
   "min": "2015-01-19",
-  "max": "2026-12-11"
+  "max": "2026-12-14"
  },
  "sources": [
   {
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 437
+   "count": 438
   },
   {
    "id": 11,
@@ -766183,6 +766183,23 @@
    "kind": null,
    "section": null,
    "date": "2026-12-11",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19760,
+   "url": "https://www.therundown.ai/articles/openai-wins-back-the-crowd",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "OpenAI wins back the crowd",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, AI enthusiasts, and welcome to our 8,138 new readers. The holidays are almost here, which means a flurry of big releases from the top AI labs to end the year with momentum. Coming off a widely panned model, OpenAI faced even higher stakes. GPT-6.3 Astra looks to have delivered a turnaround, with demos lighting up X and Sam Altman declaring OpenAI “so back.” But with Anthropic and Go",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-14",
    "verifyStatus": null,
    "tags": {}
   }
