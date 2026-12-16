@@ -761590,5 +761590,39 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19761,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/openai-skydive-runs-your-computer-by-voice",
+  "title": "OpenAI's Skydive runs your computer by voice",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, AI enthusiasts, and welcome to our 4,631 new readers. Voice prompting has taken off in 2026, as has the top AI models’ ability to use a computer. OpenAI just put those two trends together in a way that looks like the future. The company’s new Skydive mode lets ChatGPT run your Mac while you talk, clicking and typing “at the speed of thought” — and making the keyboard and mouse feel",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-15",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
+ },
+ {
+  "id": 19762,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/europe-ai-prodigy-buys-an-army-of-hands",
+  "title": "Europe’s AI prodigy buys an army of hands",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, robotics enthusiasts. Germany’s best-known image-model lab just went shopping for hands. Black Forest Labs has paid nine figures for Mimic Robotics, a two-year-old Swiss startup, to move its AI off the screen and onto the factory line. It’s Europe’s largest robotics-startup acquisition, by BFL’s own count — but so far, only one factory deployment has been publicly named. In today’",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-14",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]

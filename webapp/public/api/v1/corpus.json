@@ -1,22 +1,22 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T00:49:43.214Z",
+ "generatedAt": "2026-12-16T02:00:59.714Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 19294,
+  "articles": 19296,
   "summaries": 18965,
   "classified": 19191,
   "byKind": {
    "news": 11514,
    "tool": 4250,
    "release": 2748,
-   "unknown": 782
+   "unknown": 784
   }
  },
  "dates": {
   "min": "2015-01-19",
-  "max": "2026-12-14"
+  "max": "2026-12-15"
  },
  "sources": [
   {
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 438
+   "count": 440
   },
   {
    "id": 11,
@@ -766195,6 +766195,40 @@
    "titlePt": null,
    "summaryPt": null,
    "snippet": "Good morning, AI enthusiasts, and welcome to our 8,138 new readers. The holidays are almost here, which means a flurry of big releases from the top AI labs to end the year with momentum. Coming off a widely panned model, OpenAI faced even higher stakes. GPT-6.3 Astra looks to have delivered a turnaround, with demos lighting up X and Sam Altman declaring OpenAI “so back.” But with Anthropic and Go",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-14",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19761,
+   "url": "https://www.therundown.ai/articles/openai-skydive-runs-your-computer-by-voice",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "OpenAI's Skydive runs your computer by voice",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, AI enthusiasts, and welcome to our 4,631 new readers. Voice prompting has taken off in 2026, as has the top AI models’ ability to use a computer. OpenAI just put those two trends together in a way that looks like the future. The company’s new Skydive mode lets ChatGPT run your Mac while you talk, clicking and typing “at the speed of thought” — and making the keyboard and mouse feel",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-15",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19762,
+   "url": "https://www.therundown.ai/articles/europe-ai-prodigy-buys-an-army-of-hands",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "Europe’s AI prodigy buys an army of hands",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, robotics enthusiasts. Germany’s best-known image-model lab just went shopping for hands. Black Forest Labs has paid nine figures for Mimic Robotics, a two-year-old Swiss startup, to move its AI off the screen and onto the factory line. It’s Europe’s largest robotics-startup acquisition, by BFL’s own count — but so far, only one factory deployment has been publicly named. In today’",
    "issueUrl": "https://www.therundown.ai/articles",
    "blurb": null,
    "kind": null,
