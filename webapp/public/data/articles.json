@@ -761624,5 +761624,39 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19763,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/google-gives-music-its-own-nano-banana",
+  "title": "Google gives music its own Nano Banana",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, AI enthusiasts, and welcome to our 4,684 new readers. Last week, Google gave Nano Banana 3 the power to edit images layer by layer. This week, it’s trying to give music a Nano Banana of its own. The new Lyria 4 model lets users rework one instrument at a time, flip a song to a different genre, or create a full track from a hummed melody. Despite pushback from streaming platforms (Goo",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-16",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
+ },
+ {
+  "id": 19764,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/elon-musk-next-frontier-your-phone",
+  "title": "Elon Musk’s next frontier: your phone",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, tech enthusiasts. Starlink Mobile isn’t due until early 2028, but the prospect alone wiped around $50B off the combined market value of AT&T, Verizon, and T-Mobile. SpaceX’s CFO now says the three carriers are so “freaked out” they’re forming a “cartel” to keep Elon Musk off their turf. Also: The Apple Watch is missing key AI features, and a startup rolls up in Austin with remotel",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-15",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]
