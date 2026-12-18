@@ -761658,5 +761658,22 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19765,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks",
+  "title": "Four states sue AI labs over safety risks",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, AI enthusiasts, and welcome to our 4,886 new readers. What happens when AI’s top leaders keep asking to be regulated? Eventually, somebody answers. A new lawsuit from four U.S. states names OpenAI, Anthropic, Google, and even Chinese AI labs, pushing to stop them from building their riskiest models until an independent monitor gives the okay. The labs have called for limits on thei",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-17",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]
