@@ -1,22 +1,22 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T12:08:36.437Z",
+ "generatedAt": "2026-12-19T11:37:24.934Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 19299,
+  "articles": 19301,
   "summaries": 18965,
   "classified": 19191,
   "byKind": {
    "news": 11514,
    "tool": 4250,
    "release": 2748,
-   "unknown": 787
+   "unknown": 789
   }
  },
  "dates": {
   "min": "2015-01-19",
-  "max": "2026-12-17"
+  "max": "2026-12-18"
  },
  "sources": [
   {
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 443
+   "count": 445
   },
   {
    "id": 11,
@@ -766280,6 +766280,40 @@
    "titlePt": null,
    "summaryPt": null,
    "snippet": "Good morning, AI enthusiasts, and welcome to our 4,886 new readers. What happens when AI’s top leaders keep asking to be regulated? Eventually, somebody answers. A new lawsuit from four U.S. states names OpenAI, Anthropic, Google, and even Chinese AI labs, pushing to stop them from building their riskiest models until an independent monitor gives the okay. The labs have called for limits on thei",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-17",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19766,
+   "url": "https://www.therundown.ai/articles/claude-digs-up-biology-s-hidden-secrets",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "Claude digs up biology’s hidden secrets",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, AI enthusiasts, and welcome to our 5,056 new readers. Christmas has come early for scientists, all thanks to Anthropic. In just two months, the company’s Claude agents dug up tens of thousands of possible biology discoveries in public DNA data, including a clue to why some viral infections could contribute to autoimmune disease and a possible mix-up in a go-to cancer model. Now,",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-18",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19767,
+   "url": "https://www.therundown.ai/articles/new-post-78cbba98e1a3148f",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "The $20.6B startup giving robots a brain",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, robotics enthusiasts . Physical Intelligence’s new robot brain can solder wires, dial in an espresso grinder, and put away your laundry. But π1’s best trick may be recovering from its own screwups — and investors are reportedly putting $1.5B behind it. Also: Amazon unveils a humanoid that works at warp speed, and Boston Dynamics’ robot dog lands a delivery gig. In today’s robotics",
    "issueUrl": "https://www.therundown.ai/articles",
    "blurb": null,
    "kind": null,
