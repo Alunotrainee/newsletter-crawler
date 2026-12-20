@@ -761709,5 +761709,22 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19768,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/tiktok-endless-scroll-costs-2b",
+  "title": "TikTok's endless scroll costs $2B",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, tech enthusiasts. Even Netflix eventually asks if you’re still watching. TikTok happily serves up video No. 501. The European Commission just put a €1.91B ($2.04B) price tag on that design — one that it says keeps 15% of minors on the app more than four hours a day. But TikTok says regulators are mistaking screen time for harm. P.S. The Rundown Tech will be taking a break next week",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-18",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]
