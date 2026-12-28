@@ -761726,5 +761726,22 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19769,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/ai-s-wildest-year-rewound",
+  "title": "AI’s wildest year, rewound",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, AI enthusiasts, and welcome to our 37,681 new readers. We’re back, and we hope you had a very merry Christmas! With 2027 just days away, it’s time to grab the last of the holiday cookies, sit back, and rewind with us. AI packed about a decade’s worth of headlines into the past 12 months, and even we had trouble keeping up. So before the next big year begins, here’s a look back at t",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-28",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]
