@@ -761743,5 +761743,39 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19770,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/ai-s-year-of-math-breakthroughs",
+  "title": "AI’s year of math breakthroughs",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, AI enthusiasts, and welcome to our 5,237 new readers. Our year-end rewind rolls on, and today’s stop is the one that moved faster than most of us expected: math. Its toughest questions used to belong to brilliant people with chalk and years to spare. In 2026, AI picked up the chalk. Here’s how it went, and why it matters to more than just mathematicians. In today’s AI rundown: Ho",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-29",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
+ },
+ {
+  "id": 19771,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/byd-challenges-tesla-s-robotaxi-dream",
+  "title": "BYD challenges Tesla’s robotaxi dream",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, robotics enthusiasts. Tesla charges $99 a month in the U.S. for a taste of Elon Musk’s robotaxi future. In China, its driving software costs $9,550 upfront. Now BYD is giving its own supervised city driving away to 3M owners — and in late January the rollout reaches the Seagull, a car that costs just a little more than Tesla’s software alone. In today’s robotics rundown: BYD brin",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-28",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]

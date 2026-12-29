@@ -1,22 +1,22 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T15:46:54.627Z",
+ "generatedAt": "2026-12-29T14:42:16.371Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 19303,
+  "articles": 19305,
   "summaries": 18965,
   "classified": 19191,
   "byKind": {
    "news": 11514,
    "tool": 4250,
    "release": 2748,
-   "unknown": 791
+   "unknown": 793
   }
  },
  "dates": {
   "min": "2015-01-19",
-  "max": "2026-12-28"
+  "max": "2026-12-29"
  },
  "sources": [
   {
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 447
+   "count": 449
   },
   {
    "id": 11,
@@ -766348,6 +766348,40 @@
    "titlePt": null,
    "summaryPt": null,
    "snippet": "Good morning, AI enthusiasts, and welcome to our 37,681 new readers. We’re back, and we hope you had a very merry Christmas! With 2027 just days away, it’s time to grab the last of the holiday cookies, sit back, and rewind with us. AI packed about a decade’s worth of headlines into the past 12 months, and even we had trouble keeping up. So before the next big year begins, here’s a look back at t",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-28",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19770,
+   "url": "https://www.therundown.ai/articles/ai-s-year-of-math-breakthroughs",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "AI’s year of math breakthroughs",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, AI enthusiasts, and welcome to our 5,237 new readers. Our year-end rewind rolls on, and today’s stop is the one that moved faster than most of us expected: math. Its toughest questions used to belong to brilliant people with chalk and years to spare. In 2026, AI picked up the chalk. Here’s how it went, and why it matters to more than just mathematicians. In today’s AI rundown: Ho",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-29",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19771,
+   "url": "https://www.therundown.ai/articles/byd-challenges-tesla-s-robotaxi-dream",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "BYD challenges Tesla’s robotaxi dream",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, robotics enthusiasts. Tesla charges $99 a month in the U.S. for a taste of Elon Musk’s robotaxi future. In China, its driving software costs $9,550 upfront. Now BYD is giving its own supervised city driving away to 3M owners — and in late January the rollout reaches the Seagull, a car that costs just a little more than Tesla’s software alone. In today’s robotics rundown: BYD brin",
    "issueUrl": "https://www.therundown.ai/articles",
    "blurb": null,
    "kind": null,
