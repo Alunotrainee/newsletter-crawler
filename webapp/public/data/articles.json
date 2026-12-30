@@ -761777,5 +761777,39 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19772,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/grading-our-2026-ai-predictions",
+  "title": "Grading our 2026 AI predictions",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, AI enthusiasts, and welcome to our 5,781 new readers. In January, we made some predictions for the year ahead in AI. They were directionally accurate, but none of us anticipated how wild things would truly get. Today, we’re grading our takes and looking back at the biggest AI finds that had scientists talking this year, from hidden planets to a possible gene editor. Plus, a bonus p",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-30",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
+ },
+ {
+  "id": 19773,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/7-tech-stories-that-shaped-2026",
+  "title": "7 tech stories that shaped 2026",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, tech enthusiasts. AI dominated tech headlines in 2026, ours included. But some of the year’s biggest stories played out elsewhere — around the Moon, on a Texas launchpad, in a melanoma trial, and in the corner office at Apple Park. Online, hackers stole about $6.3B from Binance, and social media started asking for IDs. Here’s the year in seven stories. In today’s tech rundown: 7",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-29",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]

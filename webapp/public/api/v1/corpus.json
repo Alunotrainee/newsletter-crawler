@@ -1,22 +1,22 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-29T14:42:16.371Z",
+ "generatedAt": "2026-12-30T13:49:51.390Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 19305,
+  "articles": 19307,
   "summaries": 18965,
   "classified": 19191,
   "byKind": {
    "news": 11514,
    "tool": 4250,
    "release": 2748,
-   "unknown": 793
+   "unknown": 795
   }
  },
  "dates": {
   "min": "2015-01-19",
-  "max": "2026-12-29"
+  "max": "2026-12-30"
  },
  "sources": [
   {
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 449
+   "count": 451
   },
   {
    "id": 11,
@@ -766387,6 +766387,40 @@
    "kind": null,
    "section": null,
    "date": "2026-12-28",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19772,
+   "url": "https://www.therundown.ai/articles/grading-our-2026-ai-predictions",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "Grading our 2026 AI predictions",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, AI enthusiasts, and welcome to our 5,781 new readers. In January, we made some predictions for the year ahead in AI. They were directionally accurate, but none of us anticipated how wild things would truly get. Today, we’re grading our takes and looking back at the biggest AI finds that had scientists talking this year, from hidden planets to a possible gene editor. Plus, a bonus p",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-30",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19773,
+   "url": "https://www.therundown.ai/articles/7-tech-stories-that-shaped-2026",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "7 tech stories that shaped 2026",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, tech enthusiasts. AI dominated tech headlines in 2026, ours included. But some of the year’s biggest stories played out elsewhere — around the Moon, on a Texas launchpad, in a melanoma trial, and in the corner office at Apple Park. Online, hackers stole about $6.3B from Binance, and social media started asking for IDs. Here’s the year in seven stories. In today’s tech rundown: 7",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-29",
    "verifyStatus": null,
    "tags": {}
   }
