@@ -761811,5 +761811,22 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19774,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/the-rundown-s-2026-year-in-review",
+  "title": "The Rundown's 2026 year in review",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, AI enthusiasts, and welcome to our 5,882 new readers. We’ve spent all week looking back at AI’s unrelenting year of news and advances. For our last send of 2026, we’re turning the camera around, both on us and on you. Thank you to the millions in our community who read, built, and shared with us all year, helping us build The Rundown into what it is today. We’ll see you in 2027! I",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-31",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]

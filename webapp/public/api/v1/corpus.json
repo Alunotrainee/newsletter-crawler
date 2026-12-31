@@ -1,22 +1,22 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-30T13:49:51.390Z",
+ "generatedAt": "2026-12-31T14:00:55.369Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 19307,
+  "articles": 19308,
   "summaries": 18965,
   "classified": 19191,
   "byKind": {
    "news": 11514,
    "tool": 4250,
    "release": 2748,
-   "unknown": 795
+   "unknown": 796
   }
  },
  "dates": {
   "min": "2015-01-19",
-  "max": "2026-12-30"
+  "max": "2026-12-31"
  },
  "sources": [
   {
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 451
+   "count": 452
   },
   {
    "id": 11,
@@ -766421,6 +766421,23 @@
    "kind": null,
    "section": null,
    "date": "2026-12-29",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19774,
+   "url": "https://www.therundown.ai/articles/the-rundown-s-2026-year-in-review",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "The Rundown's 2026 year in review",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, AI enthusiasts, and welcome to our 5,882 new readers. We’ve spent all week looking back at AI’s unrelenting year of news and advances. For our last send of 2026, we’re turning the camera around, both on us and on you. Thank you to the millions in our community who read, built, and shared with us all year, helping us build The Rundown into what it is today. We’ll see you in 2027! I",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-31",
    "verifyStatus": null,
    "tags": {}
   }
