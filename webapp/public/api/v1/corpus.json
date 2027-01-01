@@ -1,22 +1,22 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T14:00:55.369Z",
+ "generatedAt": "2027-01-01T14:40:56.482Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 19308,
+  "articles": 19310,
   "summaries": 18965,
   "classified": 19191,
   "byKind": {
    "news": 11514,
    "tool": 4250,
    "release": 2748,
-   "unknown": 796
+   "unknown": 798
   }
  },
  "dates": {
   "min": "2015-01-19",
-  "max": "2026-12-31"
+  "max": "2027-01-01"
  },
  "sources": [
   {
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 452
+   "count": 454
   },
   {
    "id": 11,
@@ -766433,6 +766433,40 @@
    "titlePt": null,
    "summaryPt": null,
    "snippet": "Good morning, AI enthusiasts, and welcome to our 5,882 new readers. We’ve spent all week looking back at AI’s unrelenting year of news and advances. For our last send of 2026, we’re turning the camera around, both on us and on you. Thank you to the millions in our community who read, built, and shared with us all year, helping us build The Rundown into what it is today. We’ll see you in 2027! I",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2026-12-31",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19775,
+   "url": "https://www.therundown.ai/articles/the-rundown-s-2027-ai-predictions",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "The Rundown’s 2027 AI predictions",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Happy New Year, AI enthusiasts, and welcome to our 5,796 new readers. On Wednesday, we graded our 2026 AI predictions, and now it’s time to put our 2027 picks on the record. This year’s batch includes AI curing a major disease, a robot takeover (hopefully the consumer kind), and a make-or-break moment for a legacy creative giant. Anthropic, meanwhile, is starting 2027 with a trust problem. Two s",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2027-01-01",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19776,
+   "url": "https://www.therundown.ai/articles/robotics-wild-2026-in-7-stories",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "Robotics' wild 2026, in 7 stories",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Good morning, robotics enthusiasts. In 2026, China’s Unitree was briefly worth $66B, Figure built its 1,000th humanoid, and Tesla retooled its Model S line to build Optimus. Meanwhile, the robots putting in the hours were driving cabs, assisting surgeons, and hauling supplies to the front lines in Ukraine. Here are the seven stories that defined a truly wild year in robotics. In today’s robotic",
    "issueUrl": "https://www.therundown.ai/articles",
    "blurb": null,
    "kind": null,

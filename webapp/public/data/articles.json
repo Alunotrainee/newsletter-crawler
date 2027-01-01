@@ -761828,5 +761828,39 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19775,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/the-rundown-s-2027-ai-predictions",
+  "title": "The Rundown’s 2027 AI predictions",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Happy New Year, AI enthusiasts, and welcome to our 5,796 new readers. On Wednesday, we graded our 2026 AI predictions, and now it’s time to put our 2027 picks on the record. This year’s batch includes AI curing a major disease, a robot takeover (hopefully the consumer kind), and a make-or-break moment for a legacy creative giant. Anthropic, meanwhile, is starting 2027 with a trust problem. Two s",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2027-01-01",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
+ },
+ {
+  "id": 19776,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/robotics-wild-2026-in-7-stories",
+  "title": "Robotics' wild 2026, in 7 stories",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Good morning, robotics enthusiasts. In 2026, China’s Unitree was briefly worth $66B, Figure built its 1,000th humanoid, and Tesla retooled its Model S line to build Optimus. Meanwhile, the robots putting in the hours were driving cabs, assisting surgeons, and hauling supplies to the front lines in Ukraine. Here are the seven stories that defined a truly wild year in robotics. In today’s robotic",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2026-12-31",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]
