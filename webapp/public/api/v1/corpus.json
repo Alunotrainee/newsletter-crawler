@@ -1,17 +1,17 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-01T14:40:56.482Z",
+ "generatedAt": "2027-01-02T13:12:13.688Z",
  "documentation": "/api/v1/README.md",
  "schema": "/api/v1/schema.json",
  "totals": {
-  "articles": 19310,
+  "articles": 19311,
   "summaries": 18965,
   "classified": 19191,
   "byKind": {
    "news": 11514,
    "tool": 4250,
    "release": 2748,
-   "unknown": 798
+   "unknown": 799
   }
  },
  "dates": {
@@ -67,7 +67,7 @@
   {
    "id": 7,
    "name": "The Rundown",
-   "count": 454
+   "count": 455
   },
   {
    "id": 11,
@@ -766472,6 +766472,23 @@
    "kind": null,
    "section": null,
    "date": "2026-12-31",
+   "verifyStatus": null,
+   "tags": {}
+  },
+  {
+   "id": 19777,
+   "url": "https://www.therundown.ai/articles/the-biggest-tech-breakthroughs-to-watch-in-2027",
+   "sourceId": 7,
+   "sourceName": "The Rundown",
+   "title": "The biggest tech breakthroughs to watch in 2027",
+   "titlePt": null,
+   "summaryPt": null,
+   "snippet": "Happy New Year, tech enthusiasts. We spent 2026 covering cancer vaccines built for one patient, data centers that heat homes, foldable iPhones, air taxis, and private space stations — so we’re kicking off 2027 with five predictions of our own, odds included. Also: the six biggest hardware launches to watch this year, and SpaceX’s plan to put hundreds of satellites to work for the moon. In today",
+   "issueUrl": "https://www.therundown.ai/articles",
+   "blurb": null,
+   "kind": null,
+   "section": null,
+   "date": "2027-01-01",
    "verifyStatus": null,
    "tags": {}
   }

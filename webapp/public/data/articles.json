@@ -761862,5 +761862,22 @@
   "verify_status": null,
   "verify_notes": null,
   "tags": {}
+ },
+ {
+  "id": 19777,
+  "source_id": 7,
+  "url": "https://www.therundown.ai/articles/the-biggest-tech-breakthroughs-to-watch-in-2027",
+  "title": "The biggest tech breakthroughs to watch in 2027",
+  "title_pt": null,
+  "summary_pt": null,
+  "snippet": "Happy New Year, tech enthusiasts. We spent 2026 covering cancer vaccines built for one patient, data centers that heat homes, foldable iPhones, air taxis, and private space stations — so we’re kicking off 2027 with five predictions of our own, odds included. Also: the six biggest hardware launches to watch this year, and SpaceX’s plan to put hundreds of satellites to work for the moon. In today",
+  "issue_url": "https://www.therundown.ai/articles",
+  "blurb": null,
+  "date_iso": "2027-01-01",
+  "kind": null,
+  "section": null,
+  "verify_status": null,
+  "verify_notes": null,
+  "tags": {}
  }
 ]
